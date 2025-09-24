@@ -1,0 +1,11 @@
+port => 465 
+
+auth: user => own gmail ,
+pass: pass => process.env.gmailapppass //from env file which is provided by gmail pass by giving random name,
+
+
+async func :
+
+from: own gmail (space) own name
+to: email receive as an argument with otp code 
+subject: "otp verififcation"
